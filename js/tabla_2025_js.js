@@ -5,7 +5,7 @@ const jugadores_2025 = [
     { nombre: "Eliant", partidos: 30, goles: 18, asistencias: 28, mvp: "N/A" },
     { nombre: "Sebastián", partidos: 58, goles: 37, asistencias: 19, mvp: "N/A" },
     { nombre: "Geraldo", partidos: 20, goles: 4, asistencias: 10, mvp: "N/A" },
-    { nombre: "Erick", partidos: 3, goles: 2, asistencias: 0, mvp: "N/A" },
+    { nombre: "Eric", partidos: 3, goles: 2, asistencias: 0, mvp: "N/A" },
     { nombre: "Joelfry", partidos: 24, goles: 6, asistencias: 9, mvp: "N/A" },
     { nombre: "Jacob", partidos: 4, goles: 2, asistencias: 2, mvp: "N/A" },
     { nombre: "Adonys", partidos: 12, goles: 9, asistencias: 0, mvp: "N/A" },
