@@ -1,6 +1,5 @@
  const jugadores = [
-    
-  { nombre: "Aslan", partidos: 202, goles: 251, asistencias: 130, mvp: 20, posicion: "DC/EI/MCO", nacionalidad: "Venezolano 🇻🇪", edad: 19 },
+{ nombre: "Aslan", partidos: 202, goles: 251, asistencias: 130, mvp: 20, posicion: "DC/EI/MCO", nacionalidad: "Venezolano 🇻🇪", edad: 19 },
   { nombre: "Dawins", partidos: 194, goles: 210, asistencias: 126, mvp: 16, posicion: "ED/MCO/MC", nacionalidad: "Dominicano 🇩🇴", edad: 19 },
   { nombre: "Wenderly", partidos: 148, goles: 199, asistencias: 59, mvp: 8, posicion: "DC/EI/ED", nacionalidad: "Haitiano 🇭🇹", edad: 20 }
   { nombre: "Sebastián", partidos: 185, goles: 116, asistencias: 58, mvp: 21, posicion: "DFC/DC", nacionalidad: "Venezolano 🇻🇪", edad: 21 },
